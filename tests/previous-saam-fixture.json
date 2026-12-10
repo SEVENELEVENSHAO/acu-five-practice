@@ -1,0 +1,278 @@
+[
+  {
+    "code": "LU",
+    "jeong": {
+      "plus": [
+        "太白 SP3",
+        "太渊 LU9"
+      ],
+      "minus": [
+        "少府 HT8",
+        "鱼际 LU10"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "少府 HT8",
+        "鱼际 LU10"
+      ],
+      "minus": [
+        "阴谷 KI10",
+        "尺泽 LU5"
+      ]
+    }
+  },
+  {
+    "code": "LI",
+    "jeong": {
+      "plus": [
+        "足三里 ST36",
+        "曲池 LI11"
+      ],
+      "minus": [
+        "阳谷 SI5",
+        "阳溪 LI5"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "阳谷 SI5",
+        "阳溪 LI5"
+      ],
+      "minus": [
+        "足通谷 BL66",
+        "二间 LI2"
+      ]
+    }
+  },
+  {
+    "code": "ST",
+    "jeong": {
+      "plus": [
+        "阳谷 SI5",
+        "解溪 ST41"
+      ],
+      "minus": [
+        "足临泣 GB41",
+        "陷谷 ST43"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "足临泣 GB41",
+        "陷谷 ST43"
+      ],
+      "minus": [
+        "商阳 LI1",
+        "厉兑 ST45"
+      ]
+    }
+  },
+  {
+    "code": "SP",
+    "jeong": {
+      "plus": [
+        "少府 HT8",
+        "大都 SP2"
+      ],
+      "minus": [
+        "大敦 LR1",
+        "隐白 SP1"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "大敦 LR1",
+        "隐白 SP1"
+      ],
+      "minus": [
+        "经渠 LU8",
+        "商丘 SP5"
+      ]
+    }
+  },
+  {
+    "code": "HT",
+    "jeong": {
+      "plus": [
+        "大敦 LR1",
+        "少冲 HT9"
+      ],
+      "minus": [
+        "阴谷 KI10",
+        "少海 HT3"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "阴谷 KI10",
+        "少海 HT3"
+      ],
+      "minus": [
+        "太白 SP3",
+        "神门 HT7"
+      ]
+    }
+  },
+  {
+    "code": "SI",
+    "jeong": {
+      "plus": [
+        "足临泣 GB41",
+        "后溪 SI3"
+      ],
+      "minus": [
+        "足通谷 BL66",
+        "前谷 SI2"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "足通谷 BL66",
+        "前谷 SI2"
+      ],
+      "minus": [
+        "足三里 ST36",
+        "小海 SI8"
+      ]
+    }
+  },
+  {
+    "code": "BL",
+    "jeong": {
+      "plus": [
+        "商阳 LI1",
+        "至阴 BL67"
+      ],
+      "minus": [
+        "足三里 ST36",
+        "委中 BL40"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "足三里 ST36",
+        "委中 BL40"
+      ],
+      "minus": [
+        "足临泣 GB41",
+        "束骨 BL65"
+      ]
+    }
+  },
+  {
+    "code": "KI",
+    "jeong": {
+      "plus": [
+        "经渠 LU8",
+        "复溜 KI7"
+      ],
+      "minus": [
+        "太白 SP3",
+        "太溪 KI3"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "太白 SP3",
+        "太溪 KI3"
+      ],
+      "minus": [
+        "大敦 LR1",
+        "涌泉 KI1"
+      ]
+    }
+  },
+  {
+    "code": "PC",
+    "jeong": {
+      "plus": [
+        "大敦 LR1",
+        "中冲 PC9"
+      ],
+      "minus": [
+        "阴谷 KI10",
+        "曲泽 PC3"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "阴谷 KI10",
+        "曲泽 PC3"
+      ],
+      "minus": [
+        "太白 SP3",
+        "大陵 PC7"
+      ]
+    }
+  },
+  {
+    "code": "TE",
+    "jeong": {
+      "plus": [
+        "足临泣 GB41",
+        "中渚 TE3"
+      ],
+      "minus": [
+        "足通谷 BL66",
+        "液门 TE2"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "足通谷 BL66",
+        "液门 TE2"
+      ],
+      "minus": [
+        "足三里 ST36",
+        "天井 TE10"
+      ]
+    }
+  },
+  {
+    "code": "GB",
+    "jeong": {
+      "plus": [
+        "足通谷 BL66",
+        "侠溪 GB43"
+      ],
+      "minus": [
+        "商阳 LI1",
+        "足窍阴 GB44"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "商阳 LI1",
+        "足窍阴 GB44"
+      ],
+      "minus": [
+        "阳谷 SI5",
+        "阳辅 GB38"
+      ]
+    }
+  },
+  {
+    "code": "LR",
+    "jeong": {
+      "plus": [
+        "阴谷 KI10",
+        "曲泉 LR8"
+      ],
+      "minus": [
+        "经渠 LU8",
+        "中封 LR4"
+      ]
+    },
+    "seung": {
+      "plus": [
+        "经渠 LU8",
+        "中封 LR4"
+      ],
+      "minus": [
+        "少府 HT8",
+        "行间 LR2"
+      ]
+    }
+  }
+]

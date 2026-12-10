@@ -1,0 +1,9 @@
+tmp/
+node_modules/
+*.log
+references/*-extracted.txt
+references/*.pdf
+references/*.docx
+.env
+.env.*
+!.env.example
